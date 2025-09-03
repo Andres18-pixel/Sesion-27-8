@@ -1,0 +1,14 @@
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion1\ej6\obj\Debug\net9.0\ej6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion1\ej6\obj\Debug\net9.0\ej6.AssemblyInfoInputs.cache
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion1\ej6\obj\Debug\net9.0\ej6.AssemblyInfo.cs
+C:\Users\erick\Documents\C# Programación ÑAM\Sesion1\ej6\obj\Debug\net9.0\ej6.csproj.CoreCompileInputs.cache
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\bin\Debug\net9.0\ej6.exe
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\bin\Debug\net9.0\ej6.deps.json
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\bin\Debug\net9.0\ej6.runtimeconfig.json
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\bin\Debug\net9.0\ej6.dll
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\bin\Debug\net9.0\ej6.pdb
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\obj\Debug\net9.0\ej6.dll
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\obj\Debug\net9.0\refint\ej6.dll
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\obj\Debug\net9.0\ej6.pdb
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\obj\Debug\net9.0\ej6.genruntimeconfig.cache
+C:\Users\erick\Documents\C# Programación ÑAM\sesion1\ej6\obj\Debug\net9.0\ref\ej6.dll
